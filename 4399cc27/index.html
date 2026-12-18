@@ -1,23 +1,81 @@
 <!DOCTYPE html>
 <html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="robots" content="noindex, nofollow, noarchive"><title>Datenschutzhinweis</title>
-<style>body{font-family:-apple-system,system-ui,sans-serif;max-width:42rem;margin:2rem auto;padding:0 1rem;line-height:1.55;color:#1c1c1e}h1{font-size:1.4rem}.k{color:#6e6e73;font-size:.9rem}</style>
+<meta name="robots" content="noindex, nofollow, noarchive"><title>Datenschutzhinweis für Kaufbot</title>
+<style>
+body{font-family:-apple-system,system-ui,sans-serif;max-width:42rem;margin:2rem auto;padding:0 1rem;line-height:1.55;color:#1c1c1e;overflow-wrap:anywhere}
+h1{font-size:1.4rem}h2{font-size:1.18rem;margin:1.8rem 0 .45rem}h3{font-size:1rem;margin:1.1rem 0 .3rem}
+p{margin:.5rem 0 .85rem}li+li{margin-top:.55rem}ul{padding-left:1.3rem}
+.k{color:#606065;font-size:.9rem}a{color:#184779;text-underline-offset:.14em}address{font-style:normal}
+nav{display:flex;flex-wrap:wrap;gap:.45rem 1rem;font-size:.93rem;margin:1.2rem 0}
+section{border-top:1px solid #d6d6db;margin-top:1.5rem}section h2{margin-top:1rem}
+@media print{nav{display:none}h2,h3{break-after:avoid}}
+</style>
 </head><body>
-<h1>Datenschutzhinweis</h1>
-<p class="k">Stand: 30.11.2026</p>
-<p>Die Software läuft nur in Ihrem Browser; es gibt keinen Server des Anbieters. Die Daten werden nur verarbeitet, um die von Ihnen eingestellten Aufgaben auszuführen (Art. 6 Abs. 1 Buchst. f DSGVO).</p>
+<main>
+<h1>Datenschutzhinweis für Kaufbot</h1>
+<p class="k">Stand vom 18. Dezember 2026 · Version 1.2.5 und Änderungen ab 1.2.6</p>
+<p>Kaufbot verarbeitet Fahrzeugangebote und Ihre Kaufaufträge im Browser. Wenn Sie den gemeinsamen Zugriff einschalten, gleicht Kaufbot Daten zwischen den verbundenen PCs ab und sendet nach Kaufläufen automatisch technische Messungen. Weitere Übermittlungen hängen von den Funktionen ab, die Sie nutzen.</p>
+<nav aria-label="Abschnitte">
+<a href="#zugriff">Abgleich</a><a href="#messungen">Kaufmessungen</a><a href="#meldungen">Meldungen</a><a href="#dienste">Zusatzfunktionen</a><a href="#empfaenger">Übermittlungen</a><a href="#rechte">Löschung und Rechte</a>
+</nav>
+<h2 id="kontakt">Wer ist verantwortlich?</h2>
+<address><strong>AYGÜN - AUTOMOBILE, Levent Aygün</strong><br>
+Hanauer Straße 10, 36381 Schlüchtern, Deutschland<br>
+<a href="mailto:info@ayguen-automobile.de">info@ayguen-automobile.de</a> · <a href="tel:+4966611753">+49 6661 1753</a> · <a href="https://www.ayguen-automobile.de/de/impressum.html">Impressum</a></address>
+<h2>Welche Daten werden wofür verarbeitet?</h2>
+<p>Kaufbot bereitet Fahrzeugkäufe vor und führt die von Ihnen erteilten Aufträge in Ihrer angemeldeten Sitzung beim jeweiligen Händlerportal aus. Dazu verarbeitet die Erweiterung Ihre Eingaben und Einstellungen, Fahrzeugdaten aus den Portalen, Preise, Gebote und Ergebnisse sowie ein technisches Protokoll mit Zeitangaben.</p>
+<p>Unsere berechtigten Interessen sind die Koordination der Fahrzeugkäufe sowie der zuverlässige Betrieb und die Fehlerbehebung. Darauf stützen wir die Verarbeitung nach Art. 6 Abs. 1 Buchst. f DSGVO. Wir verkaufen keine Daten und verwenden sie weder für Werbung noch zur Bonitätsprüfung.</p>
+<p>Kaufbot speichert keine Kennwörter, Bestätigungscodes, Cookies oder Anmeldetoken der Händlerportale und keine Zahlungsdaten. Eingerichtete Schlüssel für Ihr Mail-Skript und die Claude-API speichert Kaufbot nur lokal, ohne zusätzliche Verschlüsselung. Sie erscheinen weder im Export noch im Protokoll.</p>
+<section id="zugriff">
+<h2>Gemeinsamer Zugriff über Cloudflare</h2>
+<p>Bei eingeschaltetem gemeinsamem Zugriff gleichen die verbundenen PCs Aufträge, Fahrzeugdaten, Fahrzeugprofile, Einstellungen und Statistiken über einen Dienst bei Cloudflare in der EU ab. Zu den Fahrzeugdaten können Kennzeichen, Fahrzeug-Identifizierungsnummer (FIN), Fahrzeugstandort, Links zu Bildern und Gutachten, Gebote, Preisentwicklung sowie der Kaufverlauf gehören.</p>
+<p>Die PCs verschlüsseln diese Inhalte vor dem Versand. Der gemeinsame Schlüssel bleibt auf den verbundenen PCs. Für die Abwicklung sind unter anderem technische Kennungen, die PC-Kennung, Version, Zeitpunkt, Datenmenge und Verbindungsstatus sichtbar. Bei der Verbindung fällt auch die IP-Adresse an.</p>
+<p>Der Dienst löscht Fahrzeugdatenblöcke 90 Tage nach dem letzten Schreiben und Löschvermerke nach 90 Tagen. Statistikereignisse bleiben bis zu 24 Monate erhalten. Wenn Sie „Protokoll teilen“ einschalten, erhalten nur die PCs desselben Kontos Zugriff auf das bereinigte, verschlüsselte Protokoll. Der Dienst löscht es spätestens nach 14 Tagen.</p>
+</section>
+<section id="messungen">
+<h2>Automatische Kaufmessungen</h2>
+<p>Bei gemeinsamem Zugriff erfasst Kaufbot die technischen Abläufe der Kaufphasen und sendet sie nach dem Kauflauf automatisch verschlüsselt an den Abgleichdienst. Der Versand wartet, bis kein Kauf mehr in Bearbeitung ist. Enthalten sind Zeitangaben, bereinigte Anfragepfade und Seitenereignisse, die Kaufbot-Version und ein Teil der PC-Kennung. <strong>Ein Bildschirmfoto ist nicht enthalten.</strong></p>
+<p>Ab Version 1.2.6 bleibt die Messfunktion dauerhaft bestehen. Sie dient ausschließlich der Fehlersuche und technischen Optimierung von Kaufbot. Eine Leistungs- oder Verhaltenskontrolle von Beschäftigten ist ausgeschlossen.</p>
+<p>Wir holen die Messungen über GitHub Actions ab. Dort werden sie entschlüsselt und in einem privaten Projekt für die technische Auswertung bereitgestellt. Für die Auswertung nutzen wir Claude von Anthropic.</p>
 <ul>
-<li><strong>Im Browser</strong> bleiben Ihre Eingaben, die Ergebnisse, Inhalte der von Ihnen geöffneten Seiten, ein Protokoll mit Uhrzeit und Ihre Einstellungen, ohne Synchronisierung. Schlüssel (für Ihr Mail-Skript und, falls hinterlegt, Ihr Claude-API-Schlüssel) liegen nur dort, nicht zusätzlich verschlüsselt, und erscheinen weder im Export noch im Protokoll. Fahrzeugdokumente werden nicht gespeichert.</li>
-<li><strong>Nicht gespeichert</strong> werden Kennwörter, Bestätigungscodes, Cookies, Tokens der Website und Zahlungsdaten.</li>
-<li><strong>Auf Websites</strong> handelt die Software nur in Ihrem Auftrag in Reitern, in denen Sie selbst angemeldet sind.</li>
-<li><strong>Mails nur, wenn Sie sie einrichten:</strong> Berichte, Hinweise und auf Knopfdruck das Protokoll gehen über ein Google Apps Script in Ihrem eigenen Google-Konto an Sie selbst.</li>
-<li><strong>Hilfsprogramm nur, wenn Sie es einrichten:</strong> ein Hilfsprogramm auf Ihrem Rechner bekommt nur lokale Befehle.</li>
-<li><strong>mobile.de:</strong> Öffnen Sie einen Vergleichslink, stehen Fahrzeugmerkmale in der Adresse.</li>
+<li><strong>Cloudflare</strong> löscht die Nachricht nach bestätigter Abholung, spätestens nach 7 Tagen.</li>
+<li><strong>GitHub</strong> bewahrt die ZIP-Datei mit den Messungen 7 Tage ab ihrer Erstellung auf.</li>
+<li><strong>Die Zusammenfassung</strong> bleibt länger im privaten GitHub-Projekt. Ab Version 1.2.6 enthält sie die Anzahl, den Eingangstag, geprüfte Anbieter und Losnummern sowie den Link zum Abhollauf. Ein Prüfwert der zufälligen Meldungskennung hilft, doppelte Verarbeitung zu vermeiden. Die Zusammenfassung enthält kein Messprotokoll.</li>
 </ul>
+</section>
+<section id="meldungen">
+<h2>Meldungen an die Entwicklung</h2>
+<h3>Unbekannte Anbietercodes</h3>
+<p>In Version 1.2.5 melden Sie unbekannte Codes selbst über die Problemmeldung. Der bereinigte Anhang kann dabei Beispiele mit Modell, Kilometerstand und Ort enthalten.</p>
+<p><strong>Ab Version 1.2.6</strong> meldet Kaufbot unbekannte Codes bei gemeinsamem Zugriff automatisch und gebündelt. Die neue Meldung enthält ausschließlich <strong>Anbieter, Feld, Code und Häufigkeit</strong>. Sie enthält keine Fahrzeugbeispiele, Bilder oder Protokolle. GitHub Actions trägt diese Angaben nach der Entschlüsselung in einen privaten Eintrag ein. Dabei entsteht keine ZIP-Datei.</p>
+<h3>„Abi“ für Fehler und Wünsche</h3>
+<p>Ihre eigene Meldung senden Sie durch Bestätigen. Sie enthält Ihren Text, die geöffnete Ansicht, Version, einen Teil der PC-Kennung und ein bereinigtes Protokoll. Optional können Sie ein Bild des Kaufbot-Fensters mit ausgeblendeten sensiblen Feldern mitsenden. Bitte prüfen Sie die Vorschau und tragen Sie keine Namen oder Kundendaten in den Text ein.</p>
+<p>GitHub Actions legt einen privaten Eintrag mit Text, Ansicht, Version und Fehlerzeilen an. Das vollständige bereinigte Protokoll und das optionale Bild bleiben als Anhang des Laufs 7 Tage gespeichert. Zur Bearbeitung kann Claude den Text des Eintrags auswerten. Das Bild geben wir dafür nicht an Claude weiter.</p>
+<h3>Übertragung und Aufbewahrung</h3>
+<p>Beide Meldungsarten werden bei gemeinsamem Zugriff verschlüsselt an Cloudflare gesendet und über GitHub Actions abgeholt. Ohne Verbindung können Meldungen lokal auf den Versand warten. Cloudflare löscht nach bestätigter Abholung, spätestens nach 7 Tagen.</p>
+<p>Die privaten Einträge und die Zusammenfassungen der Kaufmessungen dokumentieren Fehler und deren Behebung, damit wir wiederkehrende Probleme erkennen können. Für sie gibt es keine automatische Löschung nach 7 Tagen. Sie bleiben bis zur manuellen Löschung im privaten Projekt. Löschanfragen richten Sie bitte an die <a href="#kontakt">verantwortliche Stelle</a>.</p>
+</section>
+<section id="dienste">
+<h2>Welche Zusatzfunktionen können Sie nutzen?</h2>
 <ul>
-<li>Nur wenn Sie es einschalten: Mit dem Hinterlegen Ihres eigenen Claude-Schlüssels schalten Sie diese Übermittlung ein; mit dem Löschen des Schlüssels endet sie. Nur auf Knopfdruck gehen dann Fahrzeugdokumente der geöffneten Seite als PDF (Gutachten und, falls vorhanden, die Lichtbildanlage mit Fotos der Schäden) an Anthropic PBC (USA), damit ein KI-Modell sie zusammenfasst. Fahrzeugdokumente können Personendaten Dritter enthalten, etwa Name, Anschrift, Versicherung und Schadennummer. Anthropic verarbeitet die Dokumente als Auftragsverarbeiter nach Art. 28 DSGVO auf Grundlage Ihres Vertrags mit Anthropic. Die Übermittlung in die USA stützt sich auf die Standardvertragsklauseln der EU (Art. 46 Abs. 2 Buchst. c DSGVO) im Auftragsverarbeitungsvertrag von Anthropic; Anthropic löscht die Daten spätestens nach 30 Tagen und nutzt sie nicht zum Training. Sonst keine Weitergabe oder Verkauf an Dritte, keine Werbung, kein Tracking, keine Analyse-Dienste.</li>
-<li>Das Protokoll löschen Sie in der Software selbst. Wenn Sie sie aus dem Browser entfernen, löscht der Browser alle ihre Daten.</li>
-<li>Ihre Rechte auf Auskunft, Berichtigung, Löschung, Einschränkung, Datenübertragbarkeit und Widerspruch (Art. 15 bis 21 DSGVO) können Sie zum größten Teil selbst im Browser ausüben; außerdem haben Sie das Recht auf Beschwerde bei einer Aufsichtsbehörde.</li>
+<li><strong>Berichte und Warnungen.</strong> Wenn Sie den Versand einrichten, gehen Ihre E-Mail-Adresse, Ergebnisse, Fahrzeugangaben, Preise, Hinweise und auf Ihren Wunsch ein bereinigtes Protokoll über Google Apps Script in Ihrem eigenen Google-Konto an Sie selbst.</li>
+<li><strong>Dokumente und Fragen an Claude.</strong> Hinterlegen Sie einen eigenen API-Schlüssel, kann Kaufbot bei Anthropic Gutachten und gegebenenfalls eine Lichtbildanlage mit Schadenfotos auswerten lassen. Das geschieht auf Anforderung oder bei eingeschaltetem automatischem Abruf für passende Fahrzeuge. Die Dokumente können Namen, Anschriften, Versicherungsangaben und Schadennummern Dritter enthalten. Kaufbot bewahrt die Dokumente selbst nicht auf. Bei Fragen an „Abi“ gehen Ihre Frage und der für die Antwort verwendete Fahrzeug- oder Statistikkontext an Anthropic. Mit Entfernen Ihres Schlüssels beenden Sie diese API-Nutzung. Die automatischen Kaufmessungen hängen vom gemeinsamen Zugriff ab.</li>
+<li><strong>Gutachtendienste.</strong> Bei aktivierter Anbindung ruft Kaufbot das verlinkte Gutachten bei VTI-EASI oder TÜV SÜD Auto Partner ab. Der jeweilige Dienst erhält Ihre IP-Adresse und die Kennung aus dem Link. Bei TÜV SÜD wird nur der Text zur Auswertung weitergegeben.</li>
+<li><strong>Händlersuche.</strong> Wenn Sie einen Vergleich bei mobile.de aufrufen, verwendet Kaufbot dafür Fahrzeugmerkmale wie Marke, Modell, Kilometerstand und Erstzulassung in Ihrem Händlerzugang.</li>
+<li><strong>Lokales Hilfsprogramm.</strong> Wenn Sie es einrichten, erhält es lokale Befehle auf Ihrem Rechner.</li>
 </ul>
-<p><strong>Verantwortlich:</strong> Sebastian Lotz, E-Mail: <a href="mailto:sebastian.n.lotz@gmail.com">sebastian.n.lotz@gmail.com</a></p>
+</section>
+<section id="empfaenger">
+<h2>Übermittlungen außerhalb des Europäischen Wirtschaftsraums</h2>
+<p>Bei Cloudflare, Inc., GitHub, Inc. (Microsoft), Anthropic und Google ist eine Verarbeitung in den USA möglich. Für von einer gültigen Zertifizierung unter dem EU-US Data Privacy Framework erfasste Übermittlungen gilt der Angemessenheitsbeschluss der EU-Kommission nach Art. 45 DSGVO. Als weitere Garantie kommen die EU-Standardvertragsklauseln nach Art. 46 Abs. 2 Buchst. c DSGVO zum Einsatz.</p>
+<p><a href="https://www.cloudflare.com/trust-hub/gdpr/">Cloudflare</a> und <a href="https://github.com/customer-terms/github-data-protection-agreement">GitHub</a> beschreiben beide Übermittlungswege. Für die Auswertung mit Claude können Anthropic Ireland, Limited und Anthropic PBC in den USA Daten verarbeiten. <a href="https://www.anthropic.com/legal/privacy">Anthropic</a> nennt Angemessenheitsbeschlüsse und Standardvertragsklauseln. Für die geschäftliche API-Nutzung regelt der <a href="https://www.anthropic.com/legal/data-processing-addendum">Vertrag zur Auftragsverarbeitung</a> die Standardvertragsklauseln. Bei Ihren eigenen Konten gelten die jeweiligen Vereinbarungen mit Anthropic und <a href="https://policies.google.com/privacy/frameworks?hl=de">Google</a>. Auskunft über die anwendbaren Garantien und eine Kopie erhalten Sie über die oben genannte Kontaktadresse.</p>
+</section>
+<section id="rechte">
+<h2>Was können Sie löschen?</h2>
+<p>Im Browser gelten je nach Datenart unterschiedliche Fristen. Der Kaufverlauf bleibt 7 Tage gespeichert. Kaufbot entfernt lokale Protokollblöcke, sobald der jüngste Eintrag älter als 7 Tage ist. Für Fahrzeugdaten gelten in der Regel 30 Tage, für die Preisgeschichte je FIN 90 Tage. Für laufende Aufträge benötigte Fahrzeugangaben bleiben mit dem Auftrag erhalten. Ihre Einstellungen und gespeicherten Schlüssel können Sie selbst entfernen. Auch das Protokoll können Sie in der Erweiterung löschen.</p>
+<p>Wenn Sie Kaufbot deinstallieren, entfernt Chrome die lokalen Erweiterungsdaten dieses Browserprofils. Daten anderer PCs, des Abgleichdienstes und bei GitHub bleiben davon unberührt. Für heruntergeladene Dateien und E-Mails verwalten Sie die Löschung selbst.</p>
+<h2>Ihre Rechte</h2>
+<p>Sie haben im Rahmen der gesetzlichen Voraussetzungen das Recht auf Auskunft, Berichtigung, Löschung, Einschränkung der Verarbeitung und Datenübertragbarkeit. <strong>Sie können der Verarbeitung auf Grundlage berechtigter Interessen aus Gründen widersprechen, die sich aus Ihrer besonderen Situation ergeben.</strong> Für diese Rechte nach Art. 15 bis 21 DSGVO erreichen Sie uns unter <a href="mailto:info@ayguen-automobile.de">info@ayguen-automobile.de</a>. Sie können sich außerdem bei einer Datenschutzaufsichtsbehörde beschweren.</p>
+</section>
+</main>
 </body></html>
